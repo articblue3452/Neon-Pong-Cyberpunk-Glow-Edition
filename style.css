@@ -1,0 +1,54 @@
+body {
+    background: radial-gradient(ellipse at center, #181828 0%, #0c0c1a 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Orbitron', 'Segoe UI', Arial, sans-serif;
+}
+
+#game-container {
+    position: relative;
+}
+
+#pong {
+    background: #101020;
+    display: block;
+    border-radius: 18px;
+    box-shadow: 0 0 60px #09f6, 0 0 160px #0ff2, 0 0 8px #0ffb;
+    border: 3px solid #22ffee;
+    animation: glowbg 3s infinite alternate;
+}
+
+@keyframes glowbg {
+    0% { box-shadow: 0 0 60px #0ff8, 0 0 160px #0ff3, 0 0 8px #0ffb; }
+    100% { box-shadow: 0 0 100px #09f8, 0 0 240px #0ff9, 0 0 14px #0ffb; }
+}
+
+#score {
+    position: absolute;
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #0ff;
+    font-size: 2.8rem;
+    font-family: 'Orbitron', 'sans-serif';
+    font-weight: bold;
+    letter-spacing: 18px;
+    user-select: none;
+    pointer-events: none;
+    text-shadow:
+        0 0 16px #0ff,
+        0 0 32px #0ff,
+        0 0 64px #fff8,
+        0 0 6px #0ff,
+        0 1px 0 #fff6;
+    transition: color 0.3s;
+}
+
+.separator {
+    color: #fff8;
+    margin: 0 16px;
+    text-shadow: 0 0 10px #0ff, 0 1px 0 #fff9;
+}
