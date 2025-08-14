@@ -37,7 +37,7 @@
 
 1️⃣ **Clone the Repo**  
 ```bash
-git clone https://github.com/your-username/neon-pong.git
+git https://github.com/articblue3452/Neon-Pong-Cyberpunk-Glow-Edition
 cd neon-pong
 ```
 
